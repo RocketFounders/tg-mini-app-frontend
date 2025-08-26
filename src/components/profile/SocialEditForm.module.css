@@ -1,0 +1,50 @@
+.formGroup {
+  margin-bottom: 12px;
+}
+
+.label {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--tgui--text_color);
+}
+
+.input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--tgui--text_color);
+  border-radius: 6px;
+  background: var(--tgui--bg_color);
+  color: var(--tgui--text_color);
+  opacity: 0.7;
+  box-sizing: border-box;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.saveButton {
+  background: #007AFF;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.saveButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cancelButton {
+  background: var(--tgui--secondary_bg_color);
+  color: var(--tgui--text_color);
+  border: 1px solid var(--tgui--text_color);
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  opacity: 0.7;
+}

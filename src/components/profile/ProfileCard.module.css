@@ -1,0 +1,40 @@
+.card {
+  padding: 16px;
+  margin-bottom: 16px;
+  cursor: pointer;
+  background: var(--tgui--secondary_bg_color);
+  border-radius: 12px;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.info {
+  flex: 1;
+}
+
+.name {
+  margin: 0 0 4px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--tgui--text_color);
+}
+
+.username {
+  margin: 0 0 4px 0;
+  color: var(--tgui--text_color);
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.premiumBadge {
+  background: #007AFF;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+  display: inline-block;
+}

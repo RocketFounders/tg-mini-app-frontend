@@ -1,0 +1,35 @@
+:root {
+  --tg-theme-section-bg_color: #f8f8fb;
+  --tg-card-confirmed-bg_color: #268eff;
+  --default-font:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial,
+    sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  padding-right: 0 !important;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu',
+    'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 16px;
+}
+
+button {
+  user-select: none;
+}
+
+hr {
+  width: 100%;
+  border-color: rgba(204, 204, 204, 0.2);
+}
